@@ -8,5 +8,5 @@ _xbcli_ is a command line tool for managing Digi Xbee 2.4Gh RF modules, specific
 _xbcli_ is based on the [XBee.NET](https://github.com/VGavara/xbee-dot-net) library, being compatible with all the .NET implementations compatible with .NET Standard 2.0 (.NET and .NET Core 2.0 to 6.0 and .NET Framework 4.6.1 on, among others).
 
 # Features
-_xbcli_ is a set of tools in the form of console program. These tools are hierachically organized and available as command line verbs:
-* _[xbcli config](https://github.com/VGavara/xbcli/wiki/xbcli-config)_ groups the tools for managing device configurations.
+_xbcli_ is a set of tools in the form of console program. These tools are hierachically organized and available as program commands:
+* _[xbcli profiles](https://github.com/VGavara/xbcli/wiki/xbcli-devices)_ groups the commands for managing device profiles. A device profile is a set of properties, as the serial port that connects the _xbcli_ host with the device, needed for managing it.
