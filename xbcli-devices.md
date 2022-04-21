@@ -12,12 +12,16 @@ Adds a device profile.
 
 The profile is stored in a file called `xbcli-profiles` in the local directory or in the directory set by the env. var `$XBCLI_PROFILES_DIR` if defined.
 
+### Usage
 ```
 xbcli devices add [-i, --id=PROFILE_ID]
 	[-h, --hardware=HARDWARE_TYPE] 
 	[-s, --serial=SERIAL_PORT] 
 	[-b, --baudrate=BAUD_RATE] [-p, --parity=PARITY] [-d, --data-bits=DATA_BITS] [-o, --stop-bits=STOP_BITS]
 ```
+
+### Command arguments
+### Example
 
 ## xbcli devices remove
 ## xbcli devices list
