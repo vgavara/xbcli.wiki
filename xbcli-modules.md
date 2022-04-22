@@ -59,8 +59,8 @@ Optional, default value `zigbee` (`dot4` if `HARDWARE_TYPE`=`x1`).
 #### -m, --mode
 Serial interface protocol supported by the module, being `OPERATION_MODE` one of these values:
 
-* `transparent`: Module works in transparent mode
 * `api`: Module works in API mode
+* `transparent`: Module works in transparent mode
 
 Optional, default value `api`.
 
