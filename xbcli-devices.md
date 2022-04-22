@@ -4,7 +4,8 @@ _xbcli devices_ is a command set for managing XBee device profiles.
 A device profile is a set of properties that describe the device and define how to access it. Some of these properties are:
 
 * The device hardware type.
-* The serial port that connects the _xbcli_ host and the XBee device and its features (baudrate, parity, data bits and stop bits).
+* The device data protocol.
+* The serial port that connects the _xbcli_ host and the XBee device and its features (baudrate, parity and stop bits).
 
 
 # xbcli devices commands
@@ -18,9 +19,10 @@ The profile is stored in a file called `xbcli-profiles` in the local directory o
 ```
 xbcli devices add (-i |--id=)PROFILE_ID
 	(-s |--serial-port=)SERIAL_PORT
+	[(-d |--description=)PROFILE_DESCRIPTION]
 	[(-h |--hardware=)HARDWARE_TYPE]
 	[(-p |--protocol=)PROTOCOL]
-	[(-b |--baudrate=)BAUD_RATE] [(-p |--parity=)PARITY] [(-o |--stop-bits)=STOP_BITS]
+	[(-b |--baudrate=)BAUD_RATE] [(-a |--parity=)PARITY] [(-o |--stop-bits)=STOP_BITS]
 ```
 
 ### Command arguments
@@ -29,6 +31,9 @@ Unique profile id. Required.
 
 #### -s, --serial
 Serial port identifier that connects the _xcli_ host with the XBee device. Required.
+
+#### -d, --description
+Profile verbose description. Optional.
 
 #### -h, --hardware
 Device hardware type, being `HARDWARE_TYPE` one of these values:
@@ -66,7 +71,7 @@ XBee device serial port baudrate, being `BAUD_RATE` one of these values:
 
 Optional, default value `9600`.
 
-#### -p, --parity
+#### -a, --parity
 XBee device serial port baudrate, being `PARITY` one of these values:
 
 * `none`: No parity
@@ -95,7 +100,7 @@ xbcli devices add -i xbee3ZB -s /dev/ttyS0
 The next command creates a profile identified as `xbee1` for a XBee Series 1 device connected to the serial port `COM1` with a speed of 115200 bauds, 8 data bits, 1 stop bit and no parity. Note that long parameter names are used in this example.
 
 ```bash
-xbcli devices add --id=xbee1 --serial-port=COM1 --hardware=x1 --baudrate=115200
+xbcli devices add --id=xbee1 --description="My beloved old legacy module" --serial-port=COM1 --hardware=x1 --baudrate=115200
 ```
 
 ## xbcli devices remove
