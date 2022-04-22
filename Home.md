@@ -9,7 +9,7 @@ _xbcli_ is based on the [XBee.NET](https://github.com/VGavara/xbee-dot-net) libr
 
 # Features
 _xbcli_ is a set of tools in the form of console program. These tools, or feature sets, are hierachically organized and available as program commands:
-* _[xbcli devices](https://github.com/VGavara/xbcli/wiki/xbcli-devices)_ groups the commands for managing device profiles. A device profile is a set of properties, as the serial port that connects the _xbcli_ host with the device, needed for managing it.
+* _[xbcli modules](https://github.com/VGavara/xbcli/wiki/xbcli-modules)_ groups the commands for managing XBee module profiles. A module profile is a set of properties needed for interacting with the module, as the serial port that connects the _xbcli_ host with the device, the module hardware type, ...
 
 The next diagram shows all the available commands:
 
